@@ -36,6 +36,56 @@
       }
     },
     {
+      "description": "Update the artifact parameters for CEAMSModules.ArtifactDetails.",
+      "identifier": "d960b844-0e61-4c0a-a583-65fa1d716377",
+      "inputName": "artifact_parameters",
+      "required": true,
+      "value": {
+        "kind": "literal",
+        "value": "{'flatline_activation': 'activated', 'flatline_event_group': 'art_snooz_set1_NREM', 'flatline_event_name': 'art_snooz_set1_NREM', 'flatline_threshold_val': '0.25', 'high_freq_burst_activation': 'activated', 'high_freq_burst_event_group': 'art_snooz_set1_NREM', 'high_freq_burst_event_name': 'art_snooz_set1_NREM', 'high_freq_burst_thresholdA': '4', 'high_freq_burst_thresholdB': '8', 'high_freq_burst_thresholdC': '0.1', 'persistent_noise_activation': 'activated', 'persistent_noise_event_group': 'art_snooz_set1_NREM', 'persistent_noise_event_name': 'art_snooz_set1_NREM', 'persistent_noise_thresholdA': '4', 'persistent_noise_thresholdB': '0.1', 'power_line_activation': 'activated', 'power_line_event_group': 'art_snooz_set1_NREM', 'power_line_event_name': 'art_snooz_set1_NREM', 'power_line_thresholdA': '0', 'power_line_thresholdB': '0.1', 'power_line_frequency': 60, 'baseline_variation_activation': 'activated', 'baseline_variation_event_group': 'art_snooz_set1_NREM', 'baseline_variation_event_name': 'art_snooz_set1_NREM', 'baseline_variation_threshold_val': '4', 'muscle_activation': 'activated', 'muscle_event_group': 'art_snooz_set1_NREM', 'muscle_event_name_eeg': 'art_snooz_set1_NREM', 'muscle_event_name_eeg_emg': 'art_snooz_set1_NREM', 'muscle_thresholdA': '8', 'muscle_thresholdB': '5', 'muscle_thresholdC': '5', 'artifact_output_new_event_group': 'art_snooz_set1_NREM', 'artifact_output_new_event_name': 'art_snooz_set1_NREM', 'bandpass_activation_state': 'activated', 'bandpass_type': 'lowpass', 'bandpass_cutoff': '62', 'notch_activation_state': 'bypass', 'notch_type': 'bandstop', 'notch_cutoff': '59 61', 'selection_stages': '1,2,3', 'selection_in_cycle': '0', 'selection_exclude_nremp': '0', 'selection_exclude_remp': '0'}",
+        "required": true
+      }
+    },
+    {
+      "description": "Update the cohort_filename input for CEAMSModules.ArtifactDetails.",
+      "identifier": "d960b844-0e61-4c0a-a583-65fa1d716377",
+      "inputName": "cohort_filename",
+      "required": true,
+      "value": {
+        "kind": "workspacePath",
+        "relativePath": "DetectArtifacts_cohort_report.tsv",
+        "required": true
+      }
+    },
+    {
+      "description": "Enable the artifact export for CEAMSModules.ArtifactDetails.",
+      "identifier": "d960b844-0e61-4c0a-a583-65fa1d716377",
+      "inputName": "export_artifacts",
+      "required": true,
+      "value": {
+        "kind": "literal",
+        "value": "True",
+        "required": true
+      }
+    },
+    {
+      "description": "Enable the automatic channel exclusion for CEAMSModules.ArtifactDetails.",
+      "identifier": "d960b844-0e61-4c0a-a583-65fa1d716377",
+      "inputName": "channel_exclusion",
+      "required": true,
+      "value": {
+        "kind": "literal",
+        "value": "{'enabled': True, 'threshold': 10.0, 'stages': ['N2', 'N2N3'], 'cycles': '1, 2'}",
+        "required": true
+      }
+    },
+    {
+      "description": "Activate the sleep cycles delimiter used by the channel exclusion cycles.",
+      "identifier": "f79b13a3-4fe3-4385-bc99-cad844551903",
+      "activationState": "activated",
+      "required": true
+    },
+    {
       "description": "Update the files input for CEAMSModules.PSGReader.",
       "identifier": "64feff16-15d2-4acf-b2e5-195412e476ba",
       "inputName": "files",
